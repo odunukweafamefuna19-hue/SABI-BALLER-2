@@ -1,0 +1,10 @@
+{
+  "name": "SABI BALLER 2",
+  "short_name": "Sabi Baller 2",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#060b16",
+  "theme_color": "#060b16",
+  "icons": [{ "src": "assets/icons/icon.png", "sizes": "512x512", "type": "image/png" }]
+}
