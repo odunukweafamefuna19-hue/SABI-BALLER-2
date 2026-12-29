@@ -1,8 +1,0 @@
-{
-  "name": "sabi-baller-2",
-  "version": "0.2.0",
-  "private": true,
-  "type": "module",
-  "engines": { "node": ">=18" },
-  "scripts": { "start": "node server/server.js", "test": "node tests/server.test.js" }
-}
